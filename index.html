@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>中药小科普 · 认识身边的本草</title>
+<style>
+  :root{
+    --bg:#f7f3ea;
+    --paper:#fffdf8;
+    --ink:#3a3226;
+    --sub:#7a6d5a;
+    --line:#e8ddc8;
+    --green:#4f7d5a;
+    --green-deep:#355e40;
+    --amber:#c48a3d;
+    --red:#b8544a;
+    --soft:#f1e8d6;
+    --radius:18px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+    background:var(--bg);color:var(--ink);line-height:1.75;
+  }
+  .wrap{max-width:920px;margin:0 auto;padding:0 20px 60px}
+
+  header{
+    padding:56px 0 32px;text-align:center;
+    background:linear-gradient(180deg,#ece2cc 0%,var(--bg) 100%);
+  }
+  header .seal{
+    display:inline-block;background:var(--green-deep);color:#fff;
+    font-size:13px;letter-spacing:4px;padding:6px 14px;border-radius:999px;margin-bottom:18px;
+  }
+  header h1{font-size:32px;letter-spacing:2px;margin-bottom:12px}
+  header p{color:var(--sub);font-size:15px;max-width:560px;margin:0 auto}
+
+  section{margin-top:34px}
+  h2{
+    font-size:21px;color:var(--green-deep);margin-bottom:16px;
+    padding-left:12px;border-left:4px solid var(--green);
+  }
+  .intro{
+    background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+    padding:22px 24px;box-shadow:0 2px 10px rgba(120,95,50,.08);
+  }
+  .intro p{margin-bottom:10px}
+  .intro p:last-child{margin-bottom:0}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+  .card{
+    background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+    padding:20px;box-shadow:0 2px 10px rgba(120,95,50,.08);
+  }
+  .card .name{font-size:18px;font-weight:700;color:var(--green-deep);margin-bottom:4px}
+  .card .alias{font-size:13px;color:var(--sub);margin-bottom:10px}
+  .tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+  .tag{font-size:12px;background:var(--soft);color:var(--sub);padding:3px 10px;border-radius:999px}
+  .tag.taste{background:#f6e7d2;color:var(--amber)}
+  .card ul{padding-left:18px;color:var(--ink);font-size:14.5px}
+  .card li{margin-bottom:6px}
+
+  .note{
+    background:#fbf1ee;border:1px solid #ecd2cd;border-radius:var(--radius);
+    padding:20px 24px;
+  }
+  .note h2{color:var(--red);border-left-color:var(--red)}
+  .note ul{padding-left:18px}
+  .note li{margin-bottom:10px;font-size:14.5px}
+
+  .principle{
+    background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;
+  }
+  .principle ol{padding-left:20px}
+  .principle li{margin-bottom:10px;font-size:14.5px}
+
+  footer{margin-top:44px;text-align:center;color:var(--sub);font-size:13px}
+  footer .disclaimer{max-width:600px;margin:0 auto 10px}
+
+  @media (max-width:600px){
+    header h1{font-size:25px}
+    .card{padding:16px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="seal">本草 · 科普</div>
+  <h1>认识身边的中药</h1>
+  <p>中药不是“越名贵越好”，关键在于辨证使用、适量适度。这篇内容只做基础科普，帮助你了解常见本草的特点。</p>
+</header>
+
+<div class="wrap">
+
+  <section class="intro">
+    <p><strong>什么是中药？</strong>中药是在中医理论指导下使用的药物，来源包括植物、动物和矿物，其中植物类占多数，所以常被称为“本草”。</p>
+    <p><strong>性味与归经：</strong>每味药通常会描述“四气五味”——寒热温凉与酸苦甘辛咸；归经则说明它主要作用于哪些脏腑经络。同样是调理，不同体质适合的药并不相同。</p>
+    <p><strong>配伍与剂量：</strong>中药很少单独凭感觉乱吃，讲究君臣佐使配伍；剂量、煎煮时间、服用方法都需要专业判断。</p>
+  </section>
+
+  <section>
+    <h2>常见药材小档案</h2>
+    <div class="grid">
+
+      <div class="card">
+        <div class="name">枸杞</div>
+        <div class="alias">别名：枸杞子、甘杞子</div>
+        <div class="tags">
+          <span class="tag taste">味甘 · 性平</span>
+          <span class="tag">滋补肝肾</span>
+        </div>
+        <ul>
+          <li>常用于肝肾不足、视物疲劳等日常调理场景。</li>
+          <li>可泡水、煮粥或入汤，用量宜适量。</li>
+          <li>脾胃容易胀满、大便偏稀者不宜大量食用。</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="name">黄芪</div>
+        <div class="alias">别名：北芪、绵芪</div>
+        <div class="tags">
+          <span class="tag taste">味甘 · 性微温</span>
+          <span class="tag">补气固表</span>
+        </div>
+        <ul>
+          <li>常用于气虚乏力、容易出汗等情况的调理。</li>
+          <li>常与党参、红枣等搭配煲汤。</li>
+          <li>感冒发热、上火口干、体质偏实热者不宜自行进补。</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="name">陈皮</div>
+        <div class="alias">别名：橘皮、广陈皮</div>
+        <div class="tags">
+          <span class="tag taste">味辛苦 · 性温</span>
+          <span class="tag">理气健脾</span>
+        </div>
+        <ul>
+          <li>帮助理气和胃，缓解脘腹胀闷、消化不良感。</li>
+          <li>可泡水饮用，香气清新。</li>
+          <li>干咳少痰、阴虚燥咳者应谨慎使用。</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="name">菊花</div>
+        <div class="alias">别名：杭白菊、贡菊</div>
+        <div class="tags">
+          <span class="tag taste">味甘苦 · 性微寒</span>
+          <span class="tag">疏风清热 · 明目</span>
+        </div>
+        <ul>
+          <li>常用于风热上火、眼睛干涩等日常茶饮搭配。</li>
+          <li>常与枸杞同泡，注意体质是否适合。</li>
+          <li>脾胃虚寒、容易腹泻者不宜长期大量喝菊花茶。</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="name">山药</div>
+        <div class="alias">别名：淮山、怀山药</div>
+        <div class="tags">
+          <span class="tag taste">味甘 · 性平</span>
+          <span class="tag">健脾益胃</span>
+        </div>
+        <ul>
+          <li>药食两用，常用于脾胃虚弱、日常食疗。</li>
+          <li>可蒸食、煮粥、煲汤，口感温和。</li>
+          <li>湿盛腹胀、大便干结者需结合体质适量食用。</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="name">茯苓</div>
+        <div class="alias">别名：云苓、松苓</div>
+        <div class="tags">
+          <span class="tag taste">味甘淡 · 性平</span>
+          <span class="tag">利水渗湿 · 健脾安神</span>
+        </div>
+        <ul>
+          <li>常用于脾虚湿重、身体困重、睡眠不安等调理思路。</li>
+          <li>常与山药、薏米等搭配食疗。</li>
+          <li>阴虚而无湿热、口干明显者应在专业指导下使用。</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="principle">
+    <h2>日常使用的基本原则</h2>
+    <ol>
+      <li><strong>先辨体质：</strong>同样的疲劳、上火，背后原因可能不同，不建议照搬别人的方子。</li>
+      <li><strong>药食同源也要适量：</strong>枸杞、山药、红枣等虽是常见食材，过量同样可能造成腹胀、上火或肠胃不适。</li>
+      <li><strong>不自行长期进补：</strong>补气、补血、滋阴、温阳类药材，需要结合体质判断，长期自行服用可能适得其反。</li>
+      <li><strong>特殊人群需谨慎：</strong>孕妇、哺乳期、儿童、老年人、慢性病患者及正在服药者，使用前应咨询中医师或药师。</li>
+      <li><strong>注意相互作用：</strong>中药与西药同服时，需告知医生正在使用的全部药物，避免影响疗效或增加风险。</li>
+    </ol>
+  </section>
+
+  <section class="note">
+    <h2>安全提醒</h2>
+    <ul>
+      <li>本页面仅为基础科普，<strong>不能替代医生诊断、处方或药师审核</strong>；身体不适请及时就医。</li>
+      <li>不要根据网络偏方自行抓药、配药，也不要随意加大剂量或延长服用时间。</li>
+      <li>服用后出现皮疹、瘙痒、恶心、腹泻、头晕等不适，应停用并及时咨询专业人员。</li>
+      <li>药材应从正规渠道购买，注意产地、保质期和储存方式，避免霉变、虫蛀。</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p class="disclaimer">本文内容仅供健康科普参考，具体用药请遵医嘱。如有慢性病、过敏史或正在服用其他药物，请先咨询专业医师或药师。</p>
+    <p>本草小科普 · 温和认识中药</p>
+  </footer>
+
+</div>
+</body>
+</html>
